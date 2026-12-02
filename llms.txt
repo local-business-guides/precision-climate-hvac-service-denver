@@ -23,6 +23,9 @@
 - [AC Repair in Denver for Homeowners](https://local-business-guides.github.io/precision-climate-hvac-service-denver/ac-repair-in-denver/): Need ac repair in denver? Get same-day or emergency HVAC help and clear next steps from a local contractor. Call Precision Climate HVAC Service today.
 - [Choosing the Best AC Repair in Denver](https://local-business-guides.github.io/precision-climate-hvac-service-denver/best-ac-repair/): Looking for best ac repair in Denver? Compare what matters, then request same-day or emergency HVAC service from Precision Climate HVAC Service today.
 
+## Newsroom
+- [Denver Residents Can Access AC Repair Guidance in Four Formats from Precision Climate](https://local-business-guides.github.io/precision-climate-hvac-service-denver/news/2026-12-02-denver-residents-can-access-ac-repair-guidance-in/): Precision Climate HVAC Service has published an AC repair guide for Denver readers, with companion versions on YouTube, as a podcast and on SoundCloud. (2026-12-02)
+
 ## Pages
 - [AC Repair in Denver, Colorado](https://local-business-guides.github.io/precision-climate-hvac-service-denver/): Get reliable cooling service from a family-owned HVAC company serving Denver. Call +1720-664-8310.
 - [About Precision Climate HVAC Service](https://local-business-guides.github.io/precision-climate-hvac-service-denver/about/): About Precision Climate HVAC Service, Denver.
@@ -30,4 +33,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/precision-climate-hvac-service-denver/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/precision-climate-hvac-service-denver/news/rss.xml)
 - [Main resource site](https://precision-climate-hvac-denver.localbusinesses1.chatgpt.site)

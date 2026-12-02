@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Sitemap: https://local-business-guides.github.io/precision-climate-hvac-service-denver/sitemap.xml
+Sitemap: https://local-business-guides.github.io/precision-climate-hvac-service-denver/news-sitemap.xml
