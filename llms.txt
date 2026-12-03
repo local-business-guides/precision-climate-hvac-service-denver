@@ -24,6 +24,7 @@
 - [Choosing the Best AC Repair in Denver](https://local-business-guides.github.io/precision-climate-hvac-service-denver/best-ac-repair/): Looking for best ac repair in Denver? Compare what matters, then request same-day or emergency HVAC service from Precision Climate HVAC Service today.
 
 ## Newsroom
+- [Denver Residents Can Explore HVAC Contractors in Precision Climate’s New Resource](https://local-business-guides.github.io/precision-climate-hvac-service-denver/news/2026-12-03-denver-residents-can-explore-hvac-contractors-in/): Precision Climate HVAC Service has released a Denver HVAC contractor guide with a video, podcast episode and audio version. (2026-12-03)
 - [Denver Residents Can Access AC Repair Guidance in Four Formats from Precision Climate](https://local-business-guides.github.io/precision-climate-hvac-service-denver/news/2026-12-02-denver-residents-can-access-ac-repair-guidance-in/): Precision Climate HVAC Service has published an AC repair guide for Denver readers, with companion versions on YouTube, as a podcast and on SoundCloud. (2026-12-02)
 
 ## Pages
@@ -34,4 +35,4 @@
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/precision-climate-hvac-service-denver/sitemap.xml)
 - [News RSS feed](https://local-business-guides.github.io/precision-climate-hvac-service-denver/news/rss.xml)
-- [Main resource site](https://precision-climate-hvac-denver.localbusinesses1.chatgpt.site)
+- [Main resource site](https://precision-climate-hvac-denver.localbusinesses1.chatgpt.site/hvac-contractor-denver)
